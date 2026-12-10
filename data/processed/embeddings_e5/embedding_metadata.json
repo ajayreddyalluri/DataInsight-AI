@@ -1,0 +1,346 @@
+{
+    "model": "intfloat/e5-small-v2",
+    "dimensions": 384,
+    "document_count": 24,
+    "normalized": true,
+    "document_prefix": "passage: ",
+    "query_prefix": "query: ",
+    "documents": [
+        {
+            "id": "station_235_2026-12-02",
+            "metadata": {
+                "location_id": 235,
+                "location_name": "Anand Vihar, New Delhi - DPCC",
+                "measurement_date": "2026-12-02",
+                "pollutant": "PM2.5",
+                "avg_pm25": 156.0,
+                "max_pm25": 212.0,
+                "min_pm25": 80.0,
+                "measurement_count": 17,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_50_2026-12-02",
+            "metadata": {
+                "location_id": 50,
+                "location_name": "Punjabi Bagh, Delhi - DPCC",
+                "measurement_date": "2026-12-02",
+                "pollutant": "PM2.5",
+                "avg_pm25": 205.83,
+                "max_pm25": 378.0,
+                "min_pm25": 94.3,
+                "measurement_count": 16,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_17_2026-12-02",
+            "metadata": {
+                "location_id": 17,
+                "location_name": "R K Puram, Delhi - DPCC",
+                "measurement_date": "2026-12-02",
+                "pollutant": "PM2.5",
+                "avg_pm25": 174.53,
+                "max_pm25": 299.0,
+                "min_pm25": 107.0,
+                "measurement_count": 17,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_235_2026-12-03",
+            "metadata": {
+                "location_id": 235,
+                "location_name": "Anand Vihar, New Delhi - DPCC",
+                "measurement_date": "2026-12-03",
+                "pollutant": "PM2.5",
+                "avg_pm25": 138.21,
+                "max_pm25": 185.0,
+                "min_pm25": 89.5,
+                "measurement_count": 21,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_50_2026-12-03",
+            "metadata": {
+                "location_id": 50,
+                "location_name": "Punjabi Bagh, Delhi - DPCC",
+                "measurement_date": "2026-12-03",
+                "pollutant": "PM2.5",
+                "avg_pm25": 181.27,
+                "max_pm25": 235.0,
+                "min_pm25": 110.0,
+                "measurement_count": 22,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_17_2026-12-03",
+            "metadata": {
+                "location_id": 17,
+                "location_name": "R K Puram, Delhi - DPCC",
+                "measurement_date": "2026-12-03",
+                "pollutant": "PM2.5",
+                "avg_pm25": 163.64,
+                "max_pm25": 308.0,
+                "min_pm25": 91.0,
+                "measurement_count": 22,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_235_2026-12-04",
+            "metadata": {
+                "location_id": 235,
+                "location_name": "Anand Vihar, New Delhi - DPCC",
+                "measurement_date": "2026-12-04",
+                "pollutant": "PM2.5",
+                "avg_pm25": 162.67,
+                "max_pm25": 216.0,
+                "min_pm25": 68.0,
+                "measurement_count": 21,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_50_2026-12-04",
+            "metadata": {
+                "location_id": 50,
+                "location_name": "Punjabi Bagh, Delhi - DPCC",
+                "measurement_date": "2026-12-04",
+                "pollutant": "PM2.5",
+                "avg_pm25": 205.17,
+                "max_pm25": 257.0,
+                "min_pm25": 101.0,
+                "measurement_count": 18,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_17_2026-12-04",
+            "metadata": {
+                "location_id": 17,
+                "location_name": "R K Puram, Delhi - DPCC",
+                "measurement_date": "2026-12-04",
+                "pollutant": "PM2.5",
+                "avg_pm25": 170.59,
+                "max_pm25": 248.0,
+                "min_pm25": 77.0,
+                "measurement_count": 23,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_235_2026-12-05",
+            "metadata": {
+                "location_id": 235,
+                "location_name": "Anand Vihar, New Delhi - DPCC",
+                "measurement_date": "2026-12-05",
+                "pollutant": "PM2.5",
+                "avg_pm25": 157.88,
+                "max_pm25": 203.0,
+                "min_pm25": 97.0,
+                "measurement_count": 16,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_50_2026-12-05",
+            "metadata": {
+                "location_id": 50,
+                "location_name": "Punjabi Bagh, Delhi - DPCC",
+                "measurement_date": "2026-12-05",
+                "pollutant": "PM2.5",
+                "avg_pm25": 181.99,
+                "max_pm25": 257.0,
+                "min_pm25": 97.0,
+                "measurement_count": 16,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_17_2026-12-05",
+            "metadata": {
+                "location_id": 17,
+                "location_name": "R K Puram, Delhi - DPCC",
+                "measurement_date": "2026-12-05",
+                "pollutant": "PM2.5",
+                "avg_pm25": 145.06,
+                "max_pm25": 217.0,
+                "min_pm25": 80.0,
+                "measurement_count": 16,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_235_2026-12-06",
+            "metadata": {
+                "location_id": 235,
+                "location_name": "Anand Vihar, New Delhi - DPCC",
+                "measurement_date": "2026-12-06",
+                "pollutant": "PM2.5",
+                "avg_pm25": 87.5,
+                "max_pm25": 145.0,
+                "min_pm25": 45.5,
+                "measurement_count": 11,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_50_2026-12-06",
+            "metadata": {
+                "location_id": 50,
+                "location_name": "Punjabi Bagh, Delhi - DPCC",
+                "measurement_date": "2026-12-06",
+                "pollutant": "PM2.5",
+                "avg_pm25": 115.28,
+                "max_pm25": 210.0,
+                "min_pm25": 57.0,
+                "measurement_count": 11,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_17_2026-12-06",
+            "metadata": {
+                "location_id": 17,
+                "location_name": "R K Puram, Delhi - DPCC",
+                "measurement_date": "2026-12-06",
+                "pollutant": "PM2.5",
+                "avg_pm25": 122.35,
+                "max_pm25": 195.0,
+                "min_pm25": 58.0,
+                "measurement_count": 11,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_235_2026-12-07",
+            "metadata": {
+                "location_id": 235,
+                "location_name": "Anand Vihar, New Delhi - DPCC",
+                "measurement_date": "2026-12-07",
+                "pollutant": "PM2.5",
+                "avg_pm25": 43.13,
+                "max_pm25": 57.5,
+                "min_pm25": 20.0,
+                "measurement_count": 24,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_50_2026-12-07",
+            "metadata": {
+                "location_id": 50,
+                "location_name": "Punjabi Bagh, Delhi - DPCC",
+                "measurement_date": "2026-12-07",
+                "pollutant": "PM2.5",
+                "avg_pm25": 74.37,
+                "max_pm25": 122.0,
+                "min_pm25": 6.0,
+                "measurement_count": 23,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_17_2026-12-07",
+            "metadata": {
+                "location_id": 17,
+                "location_name": "R K Puram, Delhi - DPCC",
+                "measurement_date": "2026-12-07",
+                "pollutant": "PM2.5",
+                "avg_pm25": 53.05,
+                "max_pm25": 87.3,
+                "min_pm25": 13.0,
+                "measurement_count": 24,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_235_2026-12-08",
+            "metadata": {
+                "location_id": 235,
+                "location_name": "Anand Vihar, New Delhi - DPCC",
+                "measurement_date": "2026-12-08",
+                "pollutant": "PM2.5",
+                "avg_pm25": 76.81,
+                "max_pm25": 159.0,
+                "min_pm25": 22.0,
+                "measurement_count": 21,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_50_2026-12-08",
+            "metadata": {
+                "location_id": 50,
+                "location_name": "Punjabi Bagh, Delhi - DPCC",
+                "measurement_date": "2026-12-08",
+                "pollutant": "PM2.5",
+                "avg_pm25": 86.78,
+                "max_pm25": 149.0,
+                "min_pm25": 11.3,
+                "measurement_count": 22,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_17_2026-12-08",
+            "metadata": {
+                "location_id": 17,
+                "location_name": "R K Puram, Delhi - DPCC",
+                "measurement_date": "2026-12-08",
+                "pollutant": "PM2.5",
+                "avg_pm25": 62.17,
+                "max_pm25": 133.0,
+                "min_pm25": 19.0,
+                "measurement_count": 22,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_235_2026-12-09",
+            "metadata": {
+                "location_id": 235,
+                "location_name": "Anand Vihar, New Delhi - DPCC",
+                "measurement_date": "2026-12-09",
+                "pollutant": "PM2.5",
+                "avg_pm25": 115.67,
+                "max_pm25": 129.0,
+                "min_pm25": 99.0,
+                "measurement_count": 6,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_50_2026-12-09",
+            "metadata": {
+                "location_id": 50,
+                "location_name": "Punjabi Bagh, Delhi - DPCC",
+                "measurement_date": "2026-12-09",
+                "pollutant": "PM2.5",
+                "avg_pm25": 126.83,
+                "max_pm25": 171.0,
+                "min_pm25": 99.0,
+                "measurement_count": 6,
+                "source": "OpenAQ Gold Parquet"
+            }
+        },
+        {
+            "id": "station_17_2026-12-09",
+            "metadata": {
+                "location_id": 17,
+                "location_name": "R K Puram, Delhi - DPCC",
+                "measurement_date": "2026-12-09",
+                "pollutant": "PM2.5",
+                "avg_pm25": 66.13,
+                "max_pm25": 73.5,
+                "min_pm25": 59.5,
+                "measurement_count": 6,
+                "source": "OpenAQ Gold Parquet"
+            }
+        }
+    ]
+}
