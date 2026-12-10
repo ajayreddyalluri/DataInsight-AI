@@ -320,6 +320,21 @@ From the project root:
 
 The dashboard provides an alternative interface for exploring the analytics.
 
+### Project Screenshots and API Evidence
+
+#### React Dashboard
+![DataInsight AI Dashboard](docs/images/Dashboard.png)
+
+#### FastAPI Swagger UI
+![FastAPI Swagger UI](docs/images/Swagger%20UI.png)
+
+#### RAG Query 1 — Highest Average PM2.5 Station
+![Highest Average PM2.5 Query](docs/images/Ask_Query_1.png)
+
+#### RAG Query 2 — Highest Daily Average PM2.5
+![Highest Daily Average PM2.5 Query](docs/images/Ask_Query_2.png)
+
+
 ## 13. Example Questions
 
 1. Which monitoring station recorded the highest average PM2.5?
