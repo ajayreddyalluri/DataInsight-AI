@@ -1,49 +1,40 @@
-
-@'
 # Python
 .venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Secrets and environment files
+# Secrets
 .env
 .env.*
 !.env.example
 
-# Frontend dependencies and build output
+# Frontend
 node_modules/
 dist/
 
-# Ignore generated data by default
+# Data
 data/*
 !data/processed/
-
-# Include only verified submission artifacts
 data/processed/*
 !data/processed/gold_air_quality_clean/
 !data/processed/rag_documents.jsonl
 !data/processed/embeddings_e5/
 !data/processed/faiss_e5/
 
-# Ignore Spark bookkeeping files
+# Spark
 **/._*
 **/.part-*.crc
 *.crc
 _SUCCESS
 
-# Raw, Delta and temporary data
+# Temporary
 data/raw/
 data/delta/
 data/delta_test/
-
-# Spark local files
 spark-warehouse/
 metastore_db/
 
-# Editor settings
+# Editor
 .vscode/
-
-# Local screenshots
 /screenshots/
-'@ | Set-Content -Encoding utf8 .gitignore

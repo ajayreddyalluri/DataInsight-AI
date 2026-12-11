@@ -15,7 +15,10 @@ app = FastAPI(
 # Allow the React development server to communicate with FastAPI.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+    "http://localhost:5173",
+    "https://data-insight-ai-xi.vercel.app",
+],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],

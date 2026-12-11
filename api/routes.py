@@ -3,7 +3,6 @@ from fastapi import APIRouter, HTTPException
 from fastapi.encoders import jsonable_encoder
 
 from api.schemas import AskRequest, AskResponse
-from rag.generator import generate_answer
 from rag.sql_retriever import (
     get_station_averages,
     get_highest_daily_average,
@@ -22,6 +21,8 @@ router = APIRouter()
 def ask_question(request: AskRequest):
 
     try:
+        from rag.generator import generate_answer
+
         result = generate_answer(request.q)
 
         return AskResponse(
