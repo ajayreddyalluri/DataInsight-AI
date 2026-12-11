@@ -387,5 +387,14 @@ Verified during development:
 
 ## 17. Author
 
-**DataInsight AI**
-Data Engineering, Analytics and Retrieval-Augmented Generation Project.
+
+# DataInsight AI
+
+AI-Powered Air Quality Analytics Platform
+
+**Live Demo:** https://data-insight-ai-xi.vercel.app/
+
+**GitHub Repository:** https://github.com/ajayrreddyalluri/DataInsight-AI
+
+Explore air-quality data, analyze pollution trends, compare monitoring stations, and ask natural-language questions using an AI-powered analytics assistant.
+
